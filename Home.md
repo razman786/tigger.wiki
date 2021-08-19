@@ -6,9 +6,3 @@
 
 # Documentation
 [[Documentation]]
-
-# Development
-[[Development]]
-
-# Contact
-[[Contact]]
